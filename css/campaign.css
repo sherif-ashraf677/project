@@ -1,0 +1,270 @@
+.base {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 100px auto 60px;
+  padding: 0 40px;
+  gap: 40px;
+}
+.campaign-details {
+  flex: 2;
+}
+
+.camp-img img {
+    width: 100%;
+    border-radius: 16px;
+    margin-bottom: 24px;
+    max-height: 420px;
+    object-fit: cover;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.camp-img img:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.2);
+}
+
+.camp-title {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    
+}
+
+.camp-desc {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #444;
+}
+
+#pledges {
+    flex: 1;
+    position: sticky;
+    top: 100px;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+}
+
+.update-pledges {
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+}
+
+#camp-raised {
+    font-size: 28px;
+    color: #2c3e50;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+#camp-progress, #camp-deadline {
+    font-size: 14px;
+    color: #666;
+    margin-top: 5px;
+}
+
+
+#pledges label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+#pledgeAmount {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+#pledgeMsg {
+    margin: 10px 0;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* ── Tablet (≤ 900px) ─────────────────────────────────── */
+@media (max-width: 900px) {
+    .base {
+        flex-direction: column;
+        height: auto;
+        margin: 80px 20px 40px;
+        gap: 30px;
+    }
+
+    /* Sidebar no longer needs to be sticky when stacked */
+    #pledges {
+        position: static;
+        width: 100%;
+    }
+
+    .camp-title {
+        font-size: 26px;
+    }
+
+    .camp-desc {
+        font-size: 16px;
+    }
+
+    #camp-raised {
+        font-size: 22px;
+    }
+}
+
+/* ── Mobile (≤ 600px) ─────────────────────────────────── */
+@media (max-width: 600px) {
+    .base {
+        margin: 70px 12px 30px;
+        gap: 20px;
+    }
+
+    .camp-img img {
+        max-height: 220px;
+    }
+
+    .camp-title {
+        font-size: 20px;
+    }
+
+    .camp-desc {
+        font-size: 14px;
+    }
+
+    #camp-raised {
+        font-size: 18px;
+    }
+
+    #pledges {
+        padding: 20px 16px;
+    }
+
+    #pledgeAmount {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    #btn_donate,
+    #btn_signin {
+        padding: 14px;
+        font-size: 15px;
+    }
+
+    .login-prompt-text {
+        font-size: 13px;
+    }
+}
+
+/* Replaces inline styles from campaign.html */
+.login-prompt {
+    display: none;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.login-prompt-text {
+    margin-bottom: 20px;
+    font-size: 15px;
+    color: #444;
+}
+
+.donation-form {
+    display: none;
+}
+
+#btn_donate,
+#btn_update,
+#btn_signin{
+   width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background-color: var(--btn-color);
+  color: white;
+  border: none;
+  border-radius: 15px;
+  font-size: 16px;
+  cursor: pointer;
+  }
+  #btn_donate:hover{
+    background-color: #16a34a;
+  }
+
+  #msg{
+    color: red;
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  #btn_details{
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background-color: var(--btn-color);
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+
+  .pledge {
+    background-color: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 10px;
+    transition: all 0.3s ease;
+}
+
+.pledge:hover {
+    background-color: #f0f0f0;
+    border-color: #007bff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.pledge p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #333;
+}
+
+.pledge p strong {
+    color: #555;
+}
+
+.pledge p:last-child {
+    margin-bottom: 0;
+}
+
+.pledge p:first-child {
+    font-weight: bold;
+    color: #007bff;
+    font-size: 16px;
+}
+
+.pledge p:nth-child(2) {
+    font-style: italic;
+    color: #666;
+}
+
+.pledge p:nth-child(3) {
+    font-weight: bold;
+    color: #28a745;
+}
+
+.pledge p:nth-child(4) {
+    font-size: 12px;
+    color: #999;
+}
+
+.pledge p:nth-child(5) {
+    font-size: 12px;
+    color: #999;
+}

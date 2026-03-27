@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/home.css">
+    <link rel="stylesheet" href="./css/create-campaign.css">
+    <title>create-campaign</title>
+    <script src="./js/create-campaign.js" defer></script>
+    <script src="./js/campaign.js" defer></script>
+</head>
+<body>
+    <nav class="navbar">
+        <h2><a href="index.html">back to home</a></h2>
+    </nav>
+
+    <div class="container">
+
+        <div class="form-card">
+            <h2> Create New Campaign </h2>
+
+            <form id="createCampaignForm">
+
+                <input type="text" id="title" placeholder="Campaign Title" required />
+
+                <textarea id="description" placeholder="Describe your campaign..." required></textarea>
+
+                <input type="number" id="goal" placeholder="Goal Amount ($)" required />
+
+                <input type="date" id="deadline" required />
+
+                <select id="category">
+
+
+
+                </select>
+
+                <input type="text" placeholder="Add a New Category" id="newCategory" >
+
+                <button type="button" id="btn_img" onclick="selectFile()"> upload your image here. </button>
+                <input type="file" id="image" accept="image/*" required />
+
+                <button type="submit">Create Campaign</button>
+                <p id="msg"></p>
+
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>

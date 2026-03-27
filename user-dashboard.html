@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="./js/user-dashboard.js" defer></script>
+</head>
+
+<body>
+
+    <div class="menu">
+        <ul>
+            <li class="profile">
+                <div class="img-box">
+                    <img src="./imgs/user.webp" alt="profile">
+                </div>
+                <h2 id="user_name"></h2>
+            </li>
+
+            <li id="btn_home">
+                <a href="#">
+                    <i class="fa-solid fa-house"></i>
+                    <p>Home</p>
+                </a>
+            </li>
+
+            <li id="btn_dashboard" class="active">
+                <a href="#">
+                    <i class="fa-solid fa-chart-bar"></i>
+                    <p>Dashboard</p>
+                </a>
+            </li>
+
+
+            <li id="btn_campagin">
+                <a href="#">
+                    <i class="fa-solid fa-bullhorn"></i>
+                    <p>campagins</p>
+                </a>
+            </li>
+
+            <li id="btn_pledge">
+                <a href="#">
+                    <i class="fa-solid fa-hand-holding-dollar"></i>
+                    <p>pledges</p>
+                </a>
+            </li>
+
+            <li id="btn_logout">
+                <a class="log-out" href="#">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    <p>log out</p>
+                </a>
+            </li>
+
+        </ul>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="content">
+        <div class="title-info">
+            <p>Dashboard</p>
+            <i class="fa-solid fa-chart-bar"></i>
+        </div>
+
+        <div class="data-info">
+
+
+            <div class="box" id="campaign_box">
+                <i class="fa-solid fa-bullhorn"></i>
+                <div class="data">
+                    <p>campaigns</p>
+                    <span id="campaign_count"></span>
+                </div>
+            </div>
+
+
+
+            <div class="box" id="pledge_box">
+                <i class="fa-solid fa-hand-holding-dollar"></i>
+                <div class="data">
+                    <p>pledges</p>
+                    <span id="pledge_count"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="title-info" id="table_title">
+            <p>Dashboard</p>
+            <i class="fa-solid fa-table"></i>
+        </div>
+
+        <div class="table-container">
+            <table>
+
+                <thead id="table_head">
+
+                </thead>
+
+                <tbody id="table_body">
+
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+</body>
+
+</html>

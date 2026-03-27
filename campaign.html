@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campaign Details - FundIt</title>    
+    <link rel="stylesheet" href="./css/home.css">
+    <link rel="stylesheet" href="./css/campaign.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="./js/campaign.js" defer></script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <i class="fa-solid fa-house"></i>
+            <a href="index.html">Home</a>
+        </div>
+
+        <h2 class="logo">gofundme</h2>
+
+        <div class="nav-right">
+            <a href="login.html">Sign in</a>
+        </div>
+    </nav>
+
+        <!-- campaign -->
+        <section class="base">
+
+        
+        <div class="campaign-details">
+
+            <div class="camp-img"> 
+                <img id="camp-img" src="" alt="Campaign image">
+            </div>
+            <h1 id="camp-title" class="camp-title"></h1>
+            <p id="camp-desc" class="camp-desc"></p>
+        </div>
+
+        <form id="pledges">
+
+            <div class="update-pledges"> 
+                <p id="camp-raised"> </p>
+                <div class="progress">
+                    <div class="progress-bar" id="camp-progress-bar" style="width: 0%"></div>
+                </div>
+                <p id="camp-deadline"> </p>
+            </div>
+
+            <div id="login-prompt" class="login-prompt">
+                <p class="login-prompt-text">You must be signed in to support this campaign.</p>
+                <button id="btn_signin" type="button" onclick="window.location.href='login.html'">Sign In</button>
+            </div>
+
+            <div id="donation-form" class="donation-form">
+                <label for="pledgeAmount"> Donation Amount ($): </label>
+                <input type="number" id="pledgeAmount" placeholder="Enter your donation" required>
+                <p id="pledgeMsg"></p>
+                <button type="submit" id="btn_donate">Donate</button>
+               <button type="button" id="btn_update">Update</button>
+               <button type="button" id="btn_details">Details</button>
+               <p id="msg"></p>
+            </div>
+
+        </form>
+    </section>
+
+    <section class="pledges-section">
+        <h2>Pledges</h2>
+        <div id="pledges-list"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 FundMe. All rights reserved.</p>
+        <div class="socials">
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-linkedin"></i>
+        </div>
+    </footer>
+
+</body>
+</html>

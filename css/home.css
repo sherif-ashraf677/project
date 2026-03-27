@@ -1,0 +1,356 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+  }
+  
+:root {
+    --background: #f6f7f8;
+    --btn-color:#2ecc71;
+  }
+
+
+  
+  .navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--background);
+    z-index: 1000;
+  }
+  
+  .navbar a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+  }
+  
+  #btn_log{
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0 10px;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+  }
+  .logo {
+    color: #2ecc71;
+    font-weight: bold;
+  }
+  
+  .start-btn {
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    background: white;
+    cursor: pointer;
+    font-weight: bold;
+  }
+
+  
+  .nav-left{
+    margin-left: 220px;
+  }
+  .nav-right{
+    margin-right: 220px;
+  }
+  
+
+  
+  .hero {
+    margin-top: 40px; 
+    height: 80vh;
+    background: var(--background);
+    position: relative;
+    text-align: center;
+    padding-top: 80px;
+  }
+  .hero h4 {
+    margin-top: 30px;
+    color: black;
+    margin-bottom: 20px;
+  }
+  
+  .hero h1 {
+    font-size: 60px;
+    font-weight: bold;
+  }
+  
+  .hero h1 span {
+    display: block;
+    background: var(--background);
+    color: black;
+    margin: 5px auto;
+    width: fit-content;
+    padding: 10px 20px;
+  }
+  .hero-btn {
+    margin-top: 30px;
+    padding: 18px 35px;
+    background: var(--btn-color);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 18px;  
+    font-weight: bold;
+    cursor: pointer;
+  }
+  .hero-btn:hover{
+    background-color: #16a34a;
+  }
+  .circle {
+    position: absolute;
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid var(--btn-color);
+  }
+  
+  /* Position floating images around the hero text */
+.c1 { top: 20%; left: 8%; width: 180px; height: 180px; }
+.c2 { top: 65%; left: 15%; width: 180px; height: 180px; }
+.c3 { top: 20%; right: 8%; width: 180px; height: 180px; }
+.c4 { top: 65%; right: 15%; width: 180px; height: 180px; }
+ 
+
+
+  .campaigns-section {
+    padding: 40px;
+  }
+  .campaigns-section h2 {
+    text-align: center;
+  }
+  
+  .filters {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+  }
+  
+  #search {
+    flex: 2;
+    padding: 10px;
+  }
+  
+  #category {
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+ 
+  #app {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+  }
+  
+  .campaign-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .campaign-card:hover {
+    transform: translateY(-7px);
+  }
+  
+  .card-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+    transition: 0.3s;
+  }
+  .campaign-card:hover .card-img {
+    transform: scale(1.05);
+  }
+  .card-content {
+    padding: 15px;
+  }
+  
+  .desc {
+    color: #555;
+    font-size: 14px;
+    margin: 10px 0;
+  }
+
+  .progress {
+    background: #eee;
+    border-radius: 10px;
+    height: 10px;
+    margin: 10px 0;
+  }
+  
+  .progress-bar {
+    height: 100%;
+    background: var(--btn-color);
+    border-radius: 10px;
+  }
+
+  .progress-text {
+    font-size: 13px;
+    color: #777;
+  }
+  
+  footer {
+    margin-top: 50px;
+    padding: 20px;
+    text-align: center;
+    background: #2c3e50;
+    color: white;
+  }
+  
+  .socials {
+    margin-top: 10px;
+  }
+  
+  .socials i {
+    margin: 0 10px;
+    cursor: pointer;
+    font-size: 20px;
+  }
+
+.hidden {
+    display: none;
+}
+
+.success {
+    color: green;
+    font-weight: bold;
+}
+
+/* ── Tablet (≤ 900px) ─────────────────────────────────── */
+@media (max-width: 900px) {
+
+  .navbar {
+    padding: 12px 20px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .nav-left,
+  .nav-right {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .logo {
+    order: -1;
+    width: 100%;
+    text-align: center;
+  }
+
+  /* Hide decorative floating images */
+  .circle {
+    display: none;
+  }
+
+  .hero {
+    height: auto;
+    padding: 100px 20px 60px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .hero-btn {
+    font-size: 16px;
+    padding: 14px 28px;
+  }
+
+  .campaigns-section {
+    padding: 30px 20px;
+  }
+
+  #app {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  }
+}
+
+/* ── Mobile (≤ 600px) ─────────────────────────────────── */
+@media (max-width: 600px) {
+
+  .navbar {
+    padding: 10px 16px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .nav-left,
+  .nav-right {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    width: 100%;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  .start-btn {
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    border-radius: 8px;
+  }
+
+  .hero {
+    padding: 90px 16px 50px;
+  }
+
+  .hero h4 {
+    font-size: 13px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero h1 span {
+    padding: 6px 12px;
+  }
+
+  .hero-btn {
+    font-size: 15px;
+    padding: 12px 24px;
+  }
+
+  .campaigns-section {
+    padding: 20px 12px;
+  }
+
+  .filters {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  #search,
+  #category {
+    width: 100%;
+    flex: unset;
+  }
+
+  #app {
+    grid-template-columns: 1fr;
+  }
+
+  footer {
+    padding: 16px;
+    font-size: 13px;
+  }
+}
+
