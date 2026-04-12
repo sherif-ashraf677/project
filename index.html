@@ -1,57 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FundIt - Crowdfunding Platform</title>    
-    <link rel="stylesheet" href="css/home.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <script src="./js/index.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FundIt - Crowdfunding Platform</title>
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="./js/index.js" defer></script>
 </head>
+
 <body>
 
-   <!-- Navbar -->
-   
-<nav class="navbar">
+  <!-- Navbar -->
+
+  <nav class="navbar">
     <div class="nav-left">
       <a href="#filters" id="link_search"> <i class="fa-solid fa-magnifying-glass"></i> Search</a>
       <a href="#">Donate</a>
       <a href="login.html" id="link_signin">Sign in</a>
       <a id="link_dashboard" class="hidden" style="cursor: pointer;"> My Dashboard</a>
     </div>
-  
-      <h1>My Website LOCAL CHANGE</h1>
- 
-    
+
+    <h1>My Website LOCAL + REMOTE CHANGE</h1>
     <div class="nav-right">
       <a href="#">About</a>
-      <button id="btn_log"> log out </button> 
+      <button id="btn_log"> log out </button>
       <button onclick="window.location.href='create-campaign.html'" class="start-btn">Start a Campaign</button>
     </div>
   </nav>
-  
-  
+
+
   <!-- Hero -->
   <section class="hero">
-  
+
     <div id="message" class="hidden"></div>
     <h4>#1 crowdfunding platform</h4>
-  
+
     <h1>
       <span>Successful</span>
       <span>fundraisers</span>
       <span>start here</span>
     </h1>
-  
+
     <button onclick="window.location.href='create-campaign.html'" class="hero-btn">Start a Campaign</button>
-  
+
     <!-- Floating Images -->
     <img src="./imgs/Asia.webp" class="circle c1">
     <img src="./imgs/amirca.webp" class="circle c2">
     <img src="./imgs/poor.webp" class="circle c3">
     <img src="./imgs/african.webp" class="circle c4">
-    
-  
+
+
   </section>
 
 
@@ -61,19 +61,19 @@
     <h2>Explore Campaigns</h2>
 
     <div class="filters" id="filters">
-        <input type="text" id="search" placeholder="Search campaigns...">
-      
-        <select id="category">
-          <option value="">All Categories</option>
-          <option value="Medical">Medical</option>
-          <option value="Education">Education</option>
-          <option value="Business">Business</option>
-          <option value="Charity">Charity</option>
-          
-        </select>
-      </div>
+      <input type="text" id="search" placeholder="Search campaigns...">
 
-    
+      <select id="category">
+        <option value="">All Categories</option>
+        <option value="Medical">Medical</option>
+        <option value="Education">Education</option>
+        <option value="Business">Business</option>
+        <option value="Charity">Charity</option>
+
+      </select>
+    </div>
+
+
 
     <div id="app"></div>
   </section>
@@ -103,14 +103,15 @@
     </div>
   </footer>
 
-   
-    
-      
-    
-    
-    
+
+
+
+
+
+
 
 
 
 </body>
+
 </html>
